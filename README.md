@@ -27,4 +27,6 @@ Plain HTML + CSS, hosted free on GitHub Pages. No build step: edit the HTML file
 6. **Search:** add the site to Google Search Console and submit `sitemap.xml`. Create a Google Business Profile.
 7. **Phone:** when you have a business number, add it to the nav, footer and contact page.
 
+**Cache:** when you change `assets/site.css` or `site.js`, bump the `?v=` number in the HTML files so visitors get the new version.
+
 Until the domain is live, links work at `https://cpggrowthstudio.github.io/truesurfacewraps/` (except the 404 page, which uses root paths).
