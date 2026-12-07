@@ -33,6 +33,15 @@
       d.photos=ph.filter(Boolean);
       return fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)});
     }).then(function(){f.hidden=true;var done=document.getElementById('quote-done');done.hidden=false;done.scrollIntoView({behavior:'smooth',block:'center'});})
-    .catch(function(){btn.disabled=false;btn.firstChild.textContent='Send my photos ';err.textContent='Something went wrong sending the form. Please email hello@truesurfacewraps.ca instead.';});
+    .catch(function(){btn.disabled=false;btn.firstChild.textContent='Send my photos ';err.textContent='Something went wrong sending the form. Please email ahmed@cpggrowthstudio.com instead.';});
   });
+})();
+/* Live chat (Tawk.to, free). Chats ring on the Tawk.to phone app and email.
+   Paste your Property ID from tawk.to > Administration > Chat Widget > Direct Chat Link
+   (https://tawk.to/chat/PROPERTY_ID/WIDGET_ID). Chat stays off until it is set. */
+(function(){
+  var TAWK_PROPERTY='PASTE_TAWK_PROPERTY_ID', TAWK_WIDGET='default';
+  if(/^PASTE/.test(TAWK_PROPERTY)) return;
+  window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
+  var s=document.createElement('script');s.async=true;s.src='https://embed.tawk.to/'+TAWK_PROPERTY+'/'+TAWK_WIDGET;s.charset='UTF-8';s.setAttribute('crossorigin','*');document.body.appendChild(s);
 })();
