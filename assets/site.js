@@ -1,0 +1,38 @@
+/* True Surface Wraps: menu + quote form */
+(function(){
+  var b=document.querySelector('.nav-burger'),h=document.querySelector('.nav');
+  if(b&&h){b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+})();
+(function(){
+  /* Paste the Apps Script web app URL here after deploying it */
+  var SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
+  var f=document.getElementById('quote-form'); if(!f) return;
+  var topic=new URLSearchParams(location.search).get('topic');
+  var notes=f.elements.notes, msgs={trade:'Please send the trade package (spec sheet, data sheets, COI, WSIB).',samples:'Please send a sample kit.',onepager:'Please send the one-page summary for this service.'};
+  if(topic&&msgs[topic]&&notes&&!notes.value) notes.value=msgs[topic];
+  var inp=document.getElementById('q-photos'),hint=document.getElementById('q-photo-hint');
+  inp.addEventListener('change',function(){var n=inp.files.length;hint.textContent=n?n+' photo'+(n>1?'s':'')+' selected'+(n>10?' (we will send the first 10)':''):'No photos selected';});
+  function shrink(file){return new Promise(function(res){
+    var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){
+      var m=1600,w=img.width,h=img.height,s=Math.min(1,m/Math.max(w,h)),c=document.createElement('canvas');
+      c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      res({name:file.name.replace(/\.[^.]+$/,'')+'.jpg',type:'image/jpeg',data:c.toDataURL('image/jpeg',0.8).split(',')[1]});
+    };img.onerror=function(){res(null)};img.src=r.result;};r.onerror=function(){res(null)};r.readAsDataURL(file);});}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();var err=document.getElementById('q-error');err.textContent='';
+    if(f.elements.website.value) return;
+    if(!f.elements.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.elements.email.value)){err.textContent='Please add your name and a valid email so we can send your price.';return;}
+    var btn=document.getElementById('q-submit');btn.disabled=true;btn.firstChild.textContent='Sending… ';
+    var d={formType:'quote',page:location.pathname,submittedAt:new Date().toISOString()};
+    ['propertyType','quantity','timing','name','role','email','phone','location','notes'].forEach(function(k){var el=f.elements[k];d[k]=el?(el.value||''):''});
+    var pt=f.querySelector('input[name=propertyType]:checked');d.propertyType=pt?pt.value:'';
+    d.surfaces=[].map.call(f.querySelectorAll('input[name=surfaces]:checked'),function(x){return x.value}).join(', ');
+    d.consent=f.elements.consent.checked?'yes':'no';
+    var files=[].slice.call(inp.files,0,10);
+    Promise.all(files.map(shrink)).then(function(ph){
+      d.photos=ph.filter(Boolean);
+      return fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)});
+    }).then(function(){f.hidden=true;var done=document.getElementById('quote-done');done.hidden=false;done.scrollIntoView({behavior:'smooth',block:'center'});})
+    .catch(function(){btn.disabled=false;btn.firstChild.textContent='Send my photos ';err.textContent='Something went wrong sending the form. Please email hello@truesurfacewraps.ca instead.';});
+  });
+})();
