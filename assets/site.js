@@ -1,11 +1,13 @@
-/* True Surface Wraps: menu + quote form */
+/* True Surface Wraps: menu, forms, chat */
+/* Paste the Apps Script web app URL (ends in /exec) here. Both forms use it. */
+window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
 (function(){
   var b=document.querySelector('.nav-burger'),h=document.querySelector('.nav');
   if(b&&h){b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
 })();
 (function(){
   /* Paste the Apps Script web app URL here after deploying it */
-  var SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
+  var SCRIPT_URL=window.TSW_SCRIPT_URL;
   var f=document.getElementById('quote-form'); if(!f) return;
   var topic=new URLSearchParams(location.search).get('topic');
   var notes=f.elements.notes, msgs={trade:'Please send the trade package (spec sheet, data sheets, COI, WSIB).',samples:'Please send a sample kit.',onepager:'Please send the one-page summary for this service.'};
@@ -44,4 +46,21 @@
   if(/^PASTE/.test(TAWK_PROPERTY)) return;
   window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
   var s=document.createElement('script');s.async=true;s.src='https://embed.tawk.to/'+TAWK_PROPERTY+'/'+TAWK_WIDGET;s.charset='UTF-8';s.setAttribute('crossorigin','*');document.body.appendChild(s);
+})();
+/* Trade page: sample kit request (same Apps Script endpoint) */
+(function(){
+  var f=document.getElementById('sample-form'); if(!f) return;
+  var url=(window.TSW_SCRIPT_URL||'');
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); var err=f.querySelector('[data-err]'); err.textContent='';
+    if(f.elements.website.value) return;
+    var g=function(k){return (f.elements[k].value||'').trim()};
+    if(!g('name')||!/^\S+@\S+\.\S+$/.test(g('email'))){err.textContent='Please add your name and a valid email.';return;}
+    var d={formType:'samples',page:location.pathname,submittedAt:new Date().toISOString(),name:g('name'),email:g('email'),
+      role:'Designer / contractor: '+g('firm'),propertyType:'Sample kit request',location:g('address'),
+      notes:'Project: '+g('project')+'\nFinishes: '+g('look'),consent:'no',photos:[]};
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)})
+      .then(function(){f.hidden=true;document.getElementById('sample-done').hidden=false;})
+      .catch(function(){err.textContent='Something went wrong. Please email ahmed@cpggrowthstudio.com.';});
+  });
 })();

@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#1C232A">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","@id":"https://truesurfacewraps.ca/#business","name":"True Surface Wraps","url":"https://truesurfacewraps.ca/","email":"ahmed@cpggrowthstudio.com","description":"Architectural film resurfacing for hotels, condos, offices and lobbies.","address":{"@type":"PostalAddress","addressLocality":"Burlington","addressRegion":"ON","addressCountry":"CA"},"areaServed":[{"@type":"City","name":"Burlington"},{"@type":"City","name":"Oakville"},{"@type":"City","name":"Milton"},{"@type":"City","name":"Hamilton"},{"@type":"City","name":"Stoney Creek"},{"@type":"City","name":"Mississauga"},{"@type":"City","name":"Niagara Region"}],"image":"https://truesurfacewraps.ca/images/10-building-lobby.jpg","priceRange":"$$"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://truesurfacewraps.ca/"},{"@type":"ListItem","position":2,"name":"For Designers & Contractors","item":"https://truesurfacewraps.ca/trade/"}]}</script>
@@ -26,7 +26,7 @@
 <div class="site">
 
 
-<header class="site nav" style="font-family: 'IBM Plex Sans', Arial, sans-serif; color: #1C232A;">
+<header class="site nav" style="font-family: 'Schibsted Grotesk', Arial, sans-serif; color: #1C232A;">
 <div class="wrap nav-in">
 <a class="logo" href="../" aria-label="Home">
 <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -141,20 +141,24 @@
 <p class="lede">Tell us the project and the look. We'll send up to six finishes with their data sheets, usually within a week.</p>
 <div class="card"><div class="card-pad"><h3 class="h4">Lunch-and-learn for design teams</h3><p class="body small muted">A 45-minute session at your studio on where film works, fire ratings and detailing. Bring your current project.</p><a class="link" href="../contact/">Book a session</a></div></div>
 </div>
-<form class="form card" style="padding: 28px;">
-<div class="field"><label for="r-name">Name</label><input id="r-name" type="text" placeholder="Jordan Lee"></div>
-<div class="field"><label for="r-firm">Firm</label><input id="r-firm" type="text" placeholder="Studio or company"></div>
-<div class="field field-full"><label for="r-proj">Project</label><input id="r-proj" type="text" placeholder="Hotel corridor refresh, Burlington"></div>
-<div class="field field-full"><label for="r-look">Finishes you're considering</label><textarea id="r-look" placeholder="Light oak for doors, concrete for the lobby desk"></textarea></div>
-<div class="field field-full"><label for="r-addr">Shipping address</label><input id="r-addr" type="text" placeholder="Street, city, postal code"></div>
+<div><form id="sample-form" class="form card" style="padding: 28px;" novalidate>
+<div class="field"><label for="r-name">Name</label><input id="r-name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="r-email">Work email</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+<div class="field field-full"><label for="r-firm">Firm</label><input id="r-firm" name="firm" type="text" placeholder="Studio or company"></div>
+<div class="field field-full"><label for="r-proj">Project</label><input id="r-proj" name="project" type="text" placeholder="Hotel corridor refresh, Burlington"></div>
+<div class="field field-full"><label for="r-look">Finishes you're considering</label><textarea id="r-look" name="look" placeholder="Light oak for doors, concrete for the lobby desk"></textarea></div>
+<div class="field field-full"><label for="r-addr">Shipping address</label><input id="r-addr" name="address" type="text" placeholder="Street, city, postal code"></div>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 <div class="field-full"><button class="btn btn-primary" type="submit">Request samples</button></div>
+<p class="small field-full" data-err role="alert" style="margin:0;color:#9B2C2C"></p>
 </form>
+<div id="sample-done" class="card" hidden style="padding:28px"><h3 class="h3">Thanks. Your samples are on the way.</h3><p class="body muted">We'll confirm by email and ship within a week.</p></div></div>
 </div>
 </section>
 </main>
 
 
-<footer class="site footer band-night" style="font-family: 'IBM Plex Sans', Arial, sans-serif; color: #E9ECEA;">
+<footer class="site footer band-night" style="font-family: 'Schibsted Grotesk', Arial, sans-serif; color: #E9ECEA;">
 <div class="wrap">
 <div class="footer-grid">
 <div class="stack-16">
