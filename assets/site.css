@@ -444,3 +444,10 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 @media (max-width:640px){.h2{font-size:36px}.tt-page-hero .h1{font-size:42px}}
 .nav-links a,.logo-word,.nav-cta{white-space:nowrap}
 @media (max-width:1280px) and (min-width:1081px){.nav-links{gap:0}.nav-links a{padding:10px 8px;font-size:14px}.nav-in{gap:16px}}
+
+/* ===== v5 accent: Soft clay (Dec 2026) ===== */
+:root{--pop:#EEA591;--pop-hover:#F4B9A7;--clay-ink:#A24F39;--brass:#A24F39}
+.btn-pop:hover,.tt-page-hero .btn-primary:hover,.tt-cta-band .btn-light:hover{background:var(--pop-hover);border-color:var(--pop-hover)}
+.band-night .eyebrow{color:var(--pop)}
+.band-night .logo-mark i:nth-child(2){background:var(--pop)}
+.logo-mark i:nth-child(2){background:var(--clay-ink)}
