@@ -413,3 +413,32 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
   .tt-trust{grid-template-columns:minmax(0,1fr)}
   .tt-roles{gap:16px}
 }
+
+/* ===== v3: carry the new look onto every inner page ===== */
+.h2{font-size:52px;font-weight:800;letter-spacing:-.035em;line-height:1.03}
+.sec-head .eyebrow,.section .eyebrow{color:var(--brass)}
+.card,.table-box,.qa,.callout{border-radius:24px}
+.card{border-color:transparent;box-shadow:0 1px 0 rgba(22,28,33,.04)}
+.band-white .card{background:var(--ground)}
+.pic,.photo{border-radius:24px !important}
+.band-photo>.pic{border-radius:0 !important}
+.qa-label,.table th{font-family:var(--body);font-weight:700}
+.chip{font-family:var(--body);font-weight:600}
+/* dark page hero, same as home */
+.tt-page-hero{padding-block:40px 80px !important}
+.tt-page-hero .crumbs,.tt-page-hero .crumbs a{color:var(--on-night-muted)}
+.tt-page-hero .eyebrow{align-self:flex-start;background:var(--pop);color:var(--pop-ink);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.tt-page-hero .h1{color:#fff;font-size:64px;line-height:1;letter-spacing:-.035em}
+.tt-page-hero .lede{color:var(--on-night)}
+.tt-page-hero .muted{color:var(--on-night-muted)}
+.tt-page-hero .btn-primary,.tt-cta-band .btn-light{background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+.site .tt-page-hero a.btn-primary,.site .tt-cta-band a.btn-light{color:var(--pop-ink)}
+.tt-page-hero .btn-secondary{border-color:rgba(255,255,255,.6);background:transparent}
+.site .tt-page-hero a.btn-secondary{color:#fff}
+.tt-page-hero .pdf-link,.tt-page-hero .link{color:#fff}
+.tt-page-hero .chip{background:transparent;color:var(--on-night);border-color:rgba(255,255,255,.3)}
+.tt-page-hero .qa{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:var(--on-night)}
+.tt-page-hero .qa-head{background:transparent;border-color:rgba(255,255,255,.14)}
+.tt-page-hero .qa-label{color:var(--pop)}.tt-page-hero .qa-label::before{background:var(--pop)}
+.tt-cta-band .h2{color:#fff}
+@media (max-width:640px){.h2{font-size:36px}.tt-page-hero .h1{font-size:42px}}
