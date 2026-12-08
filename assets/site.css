@@ -470,3 +470,17 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 @media (max-width:640px){.tt-facts,.tt-facts-4{grid-template-columns:minmax(0,1fr)}.tt-fact{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:12px;padding:20px}.tt-fact svg{margin:0}.tt-fact-l{flex-basis:100%}}
 .tt-page-hero .eyebrow,.band-night.tt-page-hero .eyebrow{color:var(--pop-ink)}
 .table .num,.num{font-family:var(--body);letter-spacing:0;font-variant-numeric:normal}.table .num{font-weight:600}
+
+/* Phones: price tables stack into one card per row, so no column is cut off */
+@media (max-width:640px){
+  .table{min-width:0}
+  .table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .table tr{display:block;padding:14px 18px;border-bottom:1px solid var(--line)}
+  .table tr:last-child{border-bottom:0}
+  .table td{display:flex;justify-content:space-between;gap:16px;padding:4px 0;border:0;text-align:right}
+  .table td::before{content:attr(data-label);text-align:left;color:var(--muted);font-size:13px;font-weight:500}
+  .table td:first-child{display:block;text-align:left;font-weight:600;padding-bottom:6px}
+  .table td:first-child::before{content:none}
+  .table .num{white-space:normal}
+  .chip{white-space:normal}
+}

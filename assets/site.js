@@ -19,10 +19,11 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
       var m=1600,w=img.width,h=img.height,s=Math.min(1,m/Math.max(w,h)),c=document.createElement('canvas');
       c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
       res({name:file.name.replace(/\.[^.]+$/,'')+'.jpg',type:'image/jpeg',data:c.toDataURL('image/jpeg',0.8).split(',')[1]});
-    };img.onerror=function(){res(null)};img.src=r.result;};r.onerror=function(){res(null)};r.readAsDataURL(file);});}
+    };img.onerror=function(){/* Browser can't decode it (e.g. HEIC on Chrome/Android): send the original if it's small enough */res(file.size<=4e6?{name:file.name,type:file.type||'image/heic',data:String(r.result).split(',')[1]}:null)};img.src=r.result;};r.onerror=function(){res(null)};r.readAsDataURL(file);});}
   f.addEventListener('submit',function(e){
     e.preventDefault();var err=document.getElementById('q-error');err.textContent='';
     if(f.elements.website.value) return;
+    if(!/^https:/.test(SCRIPT_URL||'')){err.textContent='Online quotes are not switched on yet. Please email your photos to ahmed@cpggrowthstudio.com.';return;}
     if(!f.elements.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.elements.email.value)){err.textContent='Please add your name and a valid email so we can send your price.';return;}
     var btn=document.getElementById('q-submit');btn.disabled=true;btn.firstChild.textContent='Sending… ';
     var d={formType:'quote',page:location.pathname,submittedAt:new Date().toISOString()};
@@ -54,6 +55,7 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
   f.addEventListener('submit',function(e){
     e.preventDefault(); var err=f.querySelector('[data-err]'); err.textContent='';
     if(f.elements.website.value) return;
+    if(!/^https:/.test(url)){err.textContent='Sample requests are not switched on yet. Please email ahmed@cpggrowthstudio.com.';return;}
     var g=function(k){return (f.elements[k].value||'').trim()};
     if(!g('name')||!/^\S+@\S+\.\S+$/.test(g('email'))){err.textContent='Please add your name and a valid email.';return;}
     var d={formType:'samples',page:location.pathname,submittedAt:new Date().toISOString(),name:g('name'),email:g('email'),
