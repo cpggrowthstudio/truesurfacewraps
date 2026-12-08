@@ -442,3 +442,5 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .tt-page-hero .qa-label{color:var(--pop)}.tt-page-hero .qa-label::before{background:var(--pop)}
 .tt-cta-band .h2{color:#fff}
 @media (max-width:640px){.h2{font-size:36px}.tt-page-hero .h1{font-size:42px}}
+.nav-links a,.logo-word,.nav-cta{white-space:nowrap}
+@media (max-width:1280px) and (min-width:1081px){.nav-links{gap:0}.nav-links a{padding:10px 8px;font-size:14px}.nav-in{gap:16px}}
