@@ -19,7 +19,7 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
       var m=1600,w=img.width,h=img.height,s=Math.min(1,m/Math.max(w,h)),c=document.createElement('canvas');
       c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
       res({name:file.name.replace(/\.[^.]+$/,'')+'.jpg',type:'image/jpeg',data:c.toDataURL('image/jpeg',0.8).split(',')[1]});
-    };img.onerror=function(){res(null)};img.src=r.result;};r.onerror=function(){res(null)};r.readAsDataURL(file);});}
+    };img.onerror=function(){/* Browser can't decode it (e.g. HEIC on Chrome/Android): send the original if it's small enough */res(file.size<=4e6?{name:file.name,type:file.type||'image/heic',data:String(r.result).split(',')[1]}:null)};img.src=r.result;};r.onerror=function(){res(null)};r.readAsDataURL(file);});}
   f.addEventListener('submit',function(e){
     e.preventDefault();var err=document.getElementById('q-error');err.textContent='';
     if(f.elements.website.value) return;
