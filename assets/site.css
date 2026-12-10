@@ -527,3 +527,5 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .fin-me1225{background:url(../images/swatches/me1225.jpg) center/cover}
 .fin-me486{background:url(../images/swatches/me486.jpg) center/cover}
 .fin-st1919{background:url(../images/swatches/st1919.jpg) center/cover}
+.fin-ps2400{background:url(../images/swatches/ps2400.jpg) center/cover}.fin-ae2162{background:url(../images/swatches/ae2162.jpg) center/cover}
+.fin-key{grid-template-columns:repeat(4,minmax(0,1fr))}
