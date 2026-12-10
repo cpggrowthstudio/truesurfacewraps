@@ -493,3 +493,6 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .scene-fins .sf-w{grid-area:w;font-size:13px;color:var(--muted);line-height:1.3}
 .scene-fins .sf-n{grid-area:n;font-weight:600;font-size:15px;line-height:1.3}
 .scene-fins .code{grid-area:code;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--graphite);white-space:nowrap}
+
+/* ===== v9 accent: neutral (Dec 10 2026), replaces soft clay ===== */
+:root{--pop:#E9ECEE;--pop-hover:#FFFFFF;--clay-ink:#4F5D69;--brass:#4F5D69}
