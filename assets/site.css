@@ -507,3 +507,11 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 @media (max-width:700px){.fin-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fin-ps2401{background:#B9725A}
 .fin-st1919{background:radial-gradient(circle at 30% 40%,rgba(160,140,110,.12) 0 6px,transparent 9px),radial-gradient(circle at 70% 70%,rgba(160,140,110,.1) 0 5px,transparent 8px),linear-gradient(160deg,#EDE6DA,#DFD5C5)}
+/* Swatch colours sampled from Ahmed's 2026-27 board photo */
+.fin-wg1220{background:repeating-linear-gradient(92deg,rgba(150,115,70,.12) 0 1px,transparent 1px 8px),linear-gradient(180deg,#DCC8AE,#CDB89E)}
+.fin-dw1883{background:repeating-linear-gradient(91deg,rgba(90,58,28,.2) 0 2px,transparent 2px 7px),linear-gradient(180deg,#C9AB8A,#BB9D7C)}
+.fin-pw2319{background:repeating-linear-gradient(92deg,rgba(0,0,0,.22) 0 2px,transparent 2px 9px),linear-gradient(180deg,#5A463A,#4C382C)}
+.fin-ps2402{background:#899586}.fin-ps2403{background:#707E85}.fin-ps2401{background:#B57D64}.fin-ps2404{background:#AA9C8B}
+.fin-me1225{background:repeating-linear-gradient(0deg,rgba(255,255,255,.16) 0 1px,transparent 1px 3px),linear-gradient(100deg,#8E7C5A,#B3A07A 45%,#958260)}
+.fin-me486{background:repeating-linear-gradient(0deg,rgba(255,255,255,.1) 0 1px,transparent 1px 3px),linear-gradient(100deg,#45362A,#5E4A37 45%,#4A3A2C)}
+.fin-st1919{background:radial-gradient(circle at 30% 40%,rgba(160,140,110,.12) 0 6px,transparent 9px),linear-gradient(160deg,#D8CFBE,#C9C0AF)}
