@@ -566,3 +566,56 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .logo-svg{display:block;height:46px;width:auto}
 .band-night .logo{color:#F5F4F0}
 @media (max-width:720px){.logo-svg{height:38px}}
+
+/* ===== v12: every homepage section fits one screen ===== */
+.section{padding-block:clamp(36px,6vh,72px)}
+.tt-sub{margin:10px 0 clamp(18px,3vh,32px)}
+.tt-h2{font-size:clamp(36px,6vh,56px)}
+/* hero: text + photo + trust row inside one viewport */
+.tt-hero{padding-block:clamp(20px,4vh,48px) 0}
+.tt-hero .stack-24{gap:clamp(12px,2vh,24px)}
+.tt-mega span{font-size:clamp(64px,13vh,132px)}
+.tt-mega{font-size:clamp(28px,4.4vh,40px)}
+.tt-photo-hero{aspect-ratio:auto;height:min(calc(100vh - 77px - 200px),620px);min-height:300px}
+.tt-trust{margin-top:clamp(16px,3vh,40px);padding:clamp(14px,2.4vh,28px) 0 clamp(16px,3vh,32px)}
+/* steps and building cards: photos sized to the screen height */
+.tt-step .tt-photo{aspect-ratio:auto;height:min(calc(100vh - 77px - 330px),440px);min-height:200px}
+.tt-role .tt-photo{aspect-ratio:auto;height:min(calc(100vh - 77px - 300px),300px);min-height:180px}
+.tt-step-t{margin:12px 0 2px}
+.tt-split .tt-photo{aspect-ratio:auto;height:min(calc(100vh - 77px - 120px),560px)}
+.tt-stats{padding-block:clamp(32px,6vh,64px)}
+@media (max-width:1080px){
+ .tt-photo-hero{height:34vh;min-height:0}
+ .tt-split .tt-photo{height:30vh}
+}
+@media (max-width:700px){
+ .tt-hero-grid{gap:16px}
+ .tt-mega span{font-size:64px}
+ .tt-mega{font-size:26px}
+ .tt-lede{font-size:16px}
+ .tt-photo-hero{height:22vh}
+ .tt-trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+ .tt-trust span{display:none}
+ /* steps: compact rows, photo left */
+ .tt-steps{gap:12px}
+ .tt-step{display:grid;grid-template-columns:110px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:14px;align-items:start}
+ .tt-step .tt-photo{grid-row:1/3;height:110px;min-height:0;border-radius:16px}
+ .tt-step-t{margin:6px 0 2px;font-size:18px}
+ /* building cards: 2x2 */
+ .tt-roles{gap:12px}
+ .tt-role .tt-photo{height:150px;min-height:0;border-radius:16px}
+ .tt-role .tt-step-t{font-size:16px;margin-top:8px}
+ .tt-role p.small{font-size:13px;line-height:1.35}
+ .tt-split{gap:20px}
+ .tt-split .tt-photo{height:26vh}
+ .tt-cta .tt-photo{display:none}
+}
+.fin-sec{padding-block:clamp(24px,3.5vh,40px)}
+@media (max-width:700px){
+ .tt-hero{padding-top:18px}
+ .tt-photo-hero{height:19vh}
+ .tt-hero .tt-fine{display:none}
+ .fin-sec .fin-key{gap:10px 14px}
+ .fin-sec .fin-board{margin-top:16px}
+}
+@media (max-width:700px){.fin-sec .fin-board{max-width:86%;margin-inline:auto}}
