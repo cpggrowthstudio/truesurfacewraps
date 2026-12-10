@@ -1,4 +1,4 @@
-/* True Surface Wraps site styles. Smoky blue-gray: mist ground, ink type, slate action colour,
+/* Finishwork Studio site styles. Smoky blue-gray: mist ground, ink type, slate action colour,
    brass for small labels, warm wood and stone in the photography. */
 :root{
   --ground:#F2F4F5; --surface:#FFFFFF; --ink:#1C232A; --graphite:#3F4D59; --muted:#56646F;
@@ -559,3 +559,4 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
  .fin-sec .btn{padding-block:12px}
 }
 @media (max-width:900px){.fin-sec{padding-block:18px 20px}.fin-layout{gap:14px}}
+.tt-kicker{margin:0;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--pop);line-height:1.5}
