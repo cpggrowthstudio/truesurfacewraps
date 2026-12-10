@@ -496,3 +496,36 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 
 /* ===== v9 accent: neutral (Dec 10 2026), replaces soft clay ===== */
 :root{--pop:#E9ECEE;--pop-hover:#FFFFFF;--clay-ink:#4F5D69;--brass:#4F5D69}
+/* Homepage swatch board */
+.fin-board{border-radius:24px;overflow:hidden;margin-top:28px}
+.fin-board img{display:block;width:100%;height:auto}
+.fin-key{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 20px}
+.fin-key li{display:flex;flex-direction:column;gap:3px;min-width:0}
+.fin-key .code{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--muted)}
+.fin-key .nm{font-weight:600;font-size:15px;line-height:1.25}
+.fin-key .use{font-size:13px;line-height:1.4;color:var(--muted)}
+@media (max-width:700px){.fin-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fin-ps2401{background:#B9725A}
+.fin-st1919{background:radial-gradient(circle at 30% 40%,rgba(160,140,110,.12) 0 6px,transparent 9px),radial-gradient(circle at 70% 70%,rgba(160,140,110,.1) 0 5px,transparent 8px),linear-gradient(160deg,#EDE6DA,#DFD5C5)}
+/* Swatch colours sampled from Ahmed's 2026-27 board photo */
+.fin-wg1220{background:repeating-linear-gradient(92deg,rgba(150,115,70,.12) 0 1px,transparent 1px 8px),linear-gradient(180deg,#DCC8AE,#CDB89E)}
+.fin-dw1883{background:repeating-linear-gradient(91deg,rgba(90,58,28,.2) 0 2px,transparent 2px 7px),linear-gradient(180deg,#C9AB8A,#BB9D7C)}
+.fin-pw2319{background:repeating-linear-gradient(92deg,rgba(0,0,0,.22) 0 2px,transparent 2px 9px),linear-gradient(180deg,#5A463A,#4C382C)}
+.fin-ps2402{background:#899586}.fin-ps2403{background:#707E85}.fin-ps2401{background:#B57D64}.fin-ps2404{background:#AA9C8B}
+.fin-me1225{background:repeating-linear-gradient(0deg,rgba(255,255,255,.16) 0 1px,transparent 1px 3px),linear-gradient(100deg,#8E7C5A,#B3A07A 45%,#958260)}
+.fin-me486{background:repeating-linear-gradient(0deg,rgba(255,255,255,.1) 0 1px,transparent 1px 3px),linear-gradient(100deg,#45362A,#5E4A37 45%,#4A3A2C)}
+.fin-st1919{background:radial-gradient(circle at 30% 40%,rgba(160,140,110,.12) 0 6px,transparent 9px),linear-gradient(160deg,#D8CFBE,#C9C0AF)}
+
+/* Swatch chips cropped from the 2026-27 board photo */
+.fin-wg1220{background:url(../images/swatches/wg1220.jpg) center/cover}
+.fin-dw1883{background:url(../images/swatches/dw1883.jpg) center/cover}
+.fin-pw2319{background:url(../images/swatches/pw2319.jpg) center/cover}
+.fin-ps2402{background:url(../images/swatches/ps2402.jpg) center/cover}
+.fin-ps2403{background:url(../images/swatches/ps2403.jpg) center/cover}
+.fin-ps2401{background:url(../images/swatches/ps2401.jpg) center/cover}
+.fin-ps2404{background:url(../images/swatches/ps2404.jpg) center/cover}
+.fin-me1225{background:url(../images/swatches/me1225.jpg) center/cover}
+.fin-me486{background:url(../images/swatches/me486.jpg) center/cover}
+.fin-st1919{background:url(../images/swatches/st1919.jpg) center/cover}
+.fin-ps2400{background:url(../images/swatches/ps2400.jpg) center/cover}.fin-ae2162{background:url(../images/swatches/ae2162.jpg) center/cover}
+.fin-key{grid-template-columns:repeat(4,minmax(0,1fr))}
