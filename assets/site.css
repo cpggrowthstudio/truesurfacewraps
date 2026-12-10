@@ -304,8 +304,8 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .fin-dw1883{background:repeating-linear-gradient(91deg,rgba(90,58,28,.24) 0 2px,transparent 2px 7px),repeating-linear-gradient(89deg,rgba(255,255,255,.12) 0 1px,transparent 1px 17px),linear-gradient(180deg,#C9A77C,#B59368)}
 .fin-pw2319{background:repeating-linear-gradient(92deg,rgba(0,0,0,.24) 0 2px,transparent 2px 9px),repeating-linear-gradient(88deg,rgba(255,255,255,.05) 0 1px,transparent 1px 23px),linear-gradient(180deg,#46372D,#33271F)}
 .fin-ps2402{background:#A2AC98}.fin-ps2403{background:#5F6F7C}.fin-ps2404{background:#A0988C}.fin-ps2400{background:#ECE5D7}
-.fin-vm305{background:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 1px,transparent 1px 3px),linear-gradient(100deg,#5E4836,#7E644D 40%,#5A4434 70%,#715843)}
-.fin-me1223{background:repeating-linear-gradient(0deg,rgba(255,255,255,.18) 0 1px,transparent 1px 3px),linear-gradient(100deg,#B39A6C,#D0BA8E 40%,#AD9466,#C6AE80)}
+.fin-me486{background:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 1px,transparent 1px 3px),linear-gradient(100deg,#5E4836,#7E644D 40%,#5A4434 70%,#715843)}
+.fin-me1225{background:repeating-linear-gradient(0deg,rgba(255,255,255,.18) 0 1px,transparent 1px 3px),linear-gradient(100deg,#B39A6C,#D0BA8E 40%,#AD9466,#C6AE80)}
 .fin-ae2162{background:radial-gradient(circle at 22% 30%,rgba(0,0,0,.08) 0 2px,transparent 3px),radial-gradient(circle at 70% 62%,rgba(0,0,0,.06) 0 3px,transparent 4px),radial-gradient(circle at 45% 82%,rgba(255,255,255,.2) 0 4px,transparent 6px),linear-gradient(160deg,#C0BDB7,#ACA8A1)}
 .hero-points{display:flex;flex-wrap:wrap;gap:10px 22px}
 .price-line{font-family:var(--mono);font-size:14px;color:var(--muted)}
@@ -484,3 +484,12 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
   .table .num{white-space:normal}
   .chip{white-space:normal}
 }
+/* Finishes page: scene cards */
+.scene .h3{margin:0}
+.scene-fins{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.scene-fins li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;grid-template-areas:"sw w code" "sw n code";column-gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.scene-fins li:first-child{border-top:0}
+.scene-fins .chipbox{grid-area:sw;width:28px;height:28px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.scene-fins .sf-w{grid-area:w;font-size:13px;color:var(--muted);line-height:1.3}
+.scene-fins .sf-n{grid-area:n;font-weight:600;font-size:15px;line-height:1.3}
+.scene-fins .code{grid-area:code;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--graphite);white-space:nowrap}
