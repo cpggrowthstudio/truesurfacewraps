@@ -619,3 +619,15 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
  .fin-sec .fin-board{margin-top:16px}
 }
 @media (max-width:700px){.fin-sec .fin-board{max-width:86%;margin-inline:auto}}
+/* Why film: one compact 3-point section (replaces stats band + photo split) */
+.tt-why{border-top:1px solid var(--line)}
+.tt-why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.tt-why-card{border:1px solid var(--line);border-radius:20px;padding:24px 24px 22px}
+.tt-why-card .tt-stat{font-size:clamp(36px,5vh,48px);margin:0 0 6px}
+.tt-why-t{font-weight:700;font-size:17px;margin:0 0 6px}
+.tt-why-card p.muted{margin:0}
+@media (max-width:700px){
+ .tt-why-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .tt-why-card{padding:14px 18px}
+ .tt-why-card .tt-stat{font-size:32px}
+}
