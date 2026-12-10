@@ -1,4 +1,4 @@
-/* True Surface Wraps: menu, forms, chat */
+/* Finishwork Studio: menu, forms, chat */
 /* Paste the Apps Script web app URL (ends in /exec) here. Both forms use it. */
 window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
 (function(){

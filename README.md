@@ -1,6 +1,6 @@
-# True Surface Wraps
+# Finishwork Studio
 
-Website for **True Surface Wraps**: architectural film (3M DI-NOC) for doors, lobbies, elevators, hotels and offices in Burlington, Hamilton and the west GTA.
+Website for **Finishwork Studio**: architectural film (3M DI-NOC) for doors, lobbies, elevators, hotels and offices in Burlington, Hamilton and the west GTA.
 
 Plain HTML + CSS, hosted free on GitHub Pages. No build step: edit the HTML files directly.
 
