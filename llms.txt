@@ -1,10 +1,10 @@
 # Finishwork Studio
 
-> Architectural film finishes for hotels, condos and offices. Based in Burlington, Ontario, serving the GTA and surrounding areas. We refinish doors, reception desks, headboards, lobby walls and elevator interiors with 3M DI-NOC film that looks like real wood, stone and metal, usually overnight or over a weekend, at a fraction of the cost of replacement.
+> Architectural film finishes for hotels, condos and offices. Based in Burlington, Ontario, serving the GTA and surrounding areas. We refinish doors, reception desks, headboards, lobby walls and elevator interiors with 3M DI-NOC film that looks like real wood, stone and metal, usually in 1 to 3 days, area by area, at a fraction of the cost of replacement.
 
 Key facts:
 - Film: 3M DI-NOC architectural film, rated to last up to 12 years indoors (3M's figure). Fire-tested, with flame and smoke test data for inspectors.
-- Work hours: nights and weekends, floor by floor, so buildings stay open.
+- Work hours: daytime by default, area by area, so buildings stay open. Nights and weekends on request.
 - Warranty: 3-year written workmanship warranty (lifting, bubbling and peeling), plus 3M's film warranty on 3M's terms.
 - Insurance: $2M liability insurance and WSIB clearance.
 - Elevator interiors are done with the building's own TSSA-registered elevator contractor.
@@ -18,6 +18,7 @@ Starting prices (CAD, before HST):
 - Reception desk or vanity front: $550 to $850
 - Elevator landing doors: $800 to $1,200 per floor
 - Elevator cab interior: $7,000 to $12,000 plus the elevator contractor's fee (new interior: $25,000 to $50,000+)
+- $1,500 job minimum. Volume pricing on request for 20+ items.
 
 ## Pages
 - [Home](https://cpggrowthstudio.github.io/truesurfacewraps/): what we do and how it works
