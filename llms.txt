@@ -20,18 +20,18 @@ Starting prices (CAD, before HST):
 - Elevator cab interior: $7,000 to $12,000 plus the elevator contractor's fee (new interior: $25,000 to $50,000+)
 
 ## Pages
-- [Home](https://truesurfacewraps.ca/): what we do and how it works
-- [Services](https://truesurfacewraps.ca/services/): everything we refinish
-- [Lobbies](https://truesurfacewraps.ca/lobbies/): condo and office lobbies, feature walls, reception desks
-- [Hotels](https://truesurfacewraps.ca/hotels/): guest room doors, headboards, vanities, corridors
-- [Elevators](https://truesurfacewraps.ca/elevators/): cab interiors and landing doors
-- [Doors and millwork](https://truesurfacewraps.ca/doors-millwork/): suite doors, frames, cabinetry
-- [Offices](https://truesurfacewraps.ca/offices/): office furniture and reception areas
-- [Finishes](https://truesurfacewraps.ca/finishes/): our 12 3M DI-NOC finishes with codes, shown in real spaces
-- [Pricing](https://truesurfacewraps.ca/pricing/): starting prices and warranty
-- [Projects](https://truesurfacewraps.ca/projects/): typical project examples
-- [Property managers](https://truesurfacewraps.ca/property-managers/): for condo boards and property managers
-- [Trade](https://truesurfacewraps.ca/trade/): for designers, contractors and GCs
-- [About](https://truesurfacewraps.ca/about/)
-- [Careers](https://truesurfacewraps.ca/careers/): installer and trainee roles
-- [Contact](https://truesurfacewraps.ca/contact/): get a price from photos
+- [Home](https://cpggrowthstudio.github.io/truesurfacewraps/): what we do and how it works
+- [Services](https://cpggrowthstudio.github.io/truesurfacewraps/services/): everything we refinish
+- [Lobbies](https://cpggrowthstudio.github.io/truesurfacewraps/lobbies/): condo and office lobbies, feature walls, reception desks
+- [Hotels](https://cpggrowthstudio.github.io/truesurfacewraps/hotels/): guest room doors, headboards, vanities, corridors
+- [Elevators](https://cpggrowthstudio.github.io/truesurfacewraps/elevators/): cab interiors and landing doors
+- [Doors and millwork](https://cpggrowthstudio.github.io/truesurfacewraps/doors-millwork/): suite doors, frames, cabinetry
+- [Offices](https://cpggrowthstudio.github.io/truesurfacewraps/offices/): office furniture and reception areas
+- [Finishes](https://cpggrowthstudio.github.io/truesurfacewraps/finishes/): our 12 3M DI-NOC finishes with codes, shown in real spaces
+- [Pricing](https://cpggrowthstudio.github.io/truesurfacewraps/pricing/): starting prices and warranty
+- [Projects](https://cpggrowthstudio.github.io/truesurfacewraps/projects/): typical project examples
+- [Property managers](https://cpggrowthstudio.github.io/truesurfacewraps/property-managers/): for condo boards and property managers
+- [Trade](https://cpggrowthstudio.github.io/truesurfacewraps/trade/): for designers, contractors and GCs
+- [About](https://cpggrowthstudio.github.io/truesurfacewraps/about/)
+- [Careers](https://cpggrowthstudio.github.io/truesurfacewraps/careers/): installer and trainee roles
+- [Contact](https://cpggrowthstudio.github.io/truesurfacewraps/contact/): get a price from photos

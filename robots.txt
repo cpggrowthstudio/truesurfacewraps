@@ -32,4 +32,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://truesurfacewraps.ca/sitemap.xml
+Sitemap: https://cpggrowthstudio.github.io/truesurfacewraps/sitemap.xml
