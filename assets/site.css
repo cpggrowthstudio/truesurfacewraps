@@ -631,3 +631,34 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
  .tt-why-card{padding:14px 18px}
  .tt-why-card .tt-stat{font-size:32px}
 }
+/* Hero: finishes used in the hero photo, shown under it */
+.hero-media{margin:0;display:flex;flex-direction:column;gap:12px}
+.tt-hero .tt-photo-hero{height:min(calc(100vh - 77px - 290px),540px);min-height:260px}
+.hero-fins{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 18px;padding:12px 16px;border:1px solid rgba(233,236,238,.16);border-radius:16px;background:rgba(255,255,255,.04)}
+.hero-fins-t{margin:0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(233,236,238,.7);max-width:80px;line-height:1.3}
+.hero-fins ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hero-fins li{display:flex;align-items:center;gap:10px;min-width:0}
+.hero-fins .chipbox{flex:none;width:34px;height:34px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.hf-n{display:block;font-weight:600;font-size:14px;line-height:1.2;color:#E9ECEE}
+.hf-c{display:block;font-family:var(--mono);font-size:11px;color:rgba(233,236,238,.65);white-space:nowrap}
+.hero-fins-more{font-size:13px;font-weight:600;color:#E9ECEE;white-space:nowrap}
+@media (max-width:1080px){.tt-hero .tt-photo-hero{height:30vh;min-height:0}}
+@media (max-width:1200px){.hero-fins{grid-template-columns:1fr}.hero-fins-t{max-width:none}}
+@media (max-width:700px){
+ .tt-hero .tt-photo-hero{height:17vh}
+ .hero-media{gap:8px}
+ .hero-fins{padding:10px 12px;gap:6px}
+ .hero-fins ul{gap:8px}
+ .hero-fins li{flex-direction:column;align-items:flex-start;gap:4px}
+ .hero-fins .chipbox{width:100%;height:22px;border-radius:6px}
+ .hf-n{font-size:12px}
+ .hf-c{font-size:10px;white-space:normal}
+ .hero-fins-more{font-size:12px}
+}
+@media (max-width:700px){.tt-hero .tt-photo-hero{height:15vh}.tt-hero .stack-24{gap:10px}}
+.hero-fins{grid-template-columns:1fr auto;gap:10px 12px}
+.hero-fins-t{max-width:none;grid-column:1;grid-row:1}
+.hero-fins-more{grid-column:2;grid-row:1}
+.hero-fins ul{grid-column:1/-1;grid-row:2}
+@media (max-width:1200px){.hero-fins{grid-template-columns:1fr auto}}
+@media (max-width:700px){.hero-fins{gap:6px 8px}}
