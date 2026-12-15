@@ -701,3 +701,5 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
  .fin-sec .tt-sub{display:none}
 }
 @media (max-width:700px){.fin-sec .fin-board{max-width:min(76%,26vh)}}
+/* Comparison column: our price stays bold, the full-replacement comparison is lighter */
+td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
