@@ -1,6 +1,6 @@
 /* Finishwork Studio: menu, forms, chat */
 /* Paste the Apps Script web app URL (ends in /exec) here. Both forms use it. */
-window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
+window.TSW_SCRIPT_URL='https://script.google.com/macros/s/AKfycbyrQbDi1z2OEsCY3PVVsmfZ5qFBxCYsHoToJ6fQxRZvb6AGcCwSluD698zBw-op5sOQ/exec';
 (function(){
   var b=document.querySelector('.nav-burger'),h=document.querySelector('.nav');
   if(b&&h){b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
