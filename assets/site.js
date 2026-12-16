@@ -23,7 +23,7 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
   f.addEventListener('submit',function(e){
     e.preventDefault();var err=document.getElementById('q-error');err.textContent='';
     if(f.elements.website.value) return;
-    if(!/^https:/.test(SCRIPT_URL||'')){err.textContent='Online quotes are not switched on yet. Please email your photos to ahmed@cpggrowthstudio.com.';return;}
+    if(!/^https:/.test(SCRIPT_URL||'')){err.textContent='Online quotes are not switched on yet. Please email your photos to ahmed@finishworkstudio.ca.';return;}
     if(!f.elements.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.elements.email.value)){err.textContent='Please add your name and a valid email so we can send your price.';return;}
     var btn=document.getElementById('q-submit');btn.disabled=true;btn.firstChild.textContent='Sending… ';
     var d={formType:'quote',page:location.pathname,submittedAt:new Date().toISOString()};
@@ -36,7 +36,7 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
       d.photos=ph.filter(Boolean);
       return fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)});
     }).then(function(){f.hidden=true;var done=document.getElementById('quote-done');done.hidden=false;done.scrollIntoView({behavior:'smooth',block:'center'});})
-    .catch(function(){btn.disabled=false;btn.firstChild.textContent='Send my photos ';err.textContent='Something went wrong sending the form. Please email ahmed@cpggrowthstudio.com instead.';});
+    .catch(function(){btn.disabled=false;btn.firstChild.textContent='Send my photos ';err.textContent='Something went wrong sending the form. Please email ahmed@finishworkstudio.ca instead.';});
   });
 })();
 /* Live chat (Tawk.to, free). Chats ring on the Tawk.to phone app and email.
@@ -55,7 +55,7 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
   f.addEventListener('submit',function(e){
     e.preventDefault(); var err=f.querySelector('[data-err]'); err.textContent='';
     if(f.elements.website.value) return;
-    if(!/^https:/.test(url)){err.textContent='Sample requests are not switched on yet. Please email ahmed@cpggrowthstudio.com.';return;}
+    if(!/^https:/.test(url)){err.textContent='Sample requests are not switched on yet. Please email ahmed@finishworkstudio.ca.';return;}
     var g=function(k){return (f.elements[k].value||'').trim()};
     if(!g('name')||!/^\S+@\S+\.\S+$/.test(g('email'))){err.textContent='Please add your name and a valid email.';return;}
     var d={formType:'samples',page:location.pathname,submittedAt:new Date().toISOString(),name:g('name'),email:g('email'),
@@ -63,6 +63,6 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
       notes:'Project: '+g('project')+'\nFinishes: '+g('look'),consent:'no',photos:[]};
     fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)})
       .then(function(){f.hidden=true;document.getElementById('sample-done').hidden=false;})
-      .catch(function(){err.textContent='Something went wrong. Please email ahmed@cpggrowthstudio.com.';});
+      .catch(function(){err.textContent='Something went wrong. Please email ahmed@finishworkstudio.ca.';});
   });
 })();
