@@ -707,3 +707,12 @@ td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
 .guide ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}
 .guide .lead{font-size:20px;line-height:1.45}
 .guide-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
+
+/* Sample approval pack block (homepage) */
+.tt-pack-list{color:var(--on-night);margin:0;padding-left:20px;display:grid;gap:8px;font-size:17px;line-height:1.45}
+.tt-pack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-self:center}
+.tt-pack-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:#fff}
+.tt-pack-card img{width:100%;aspect-ratio:640/828;object-fit:cover;border:1px solid rgba(255,255,255,.18);border-radius:6px;display:block;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tt-pack-card span{font-size:14px;font-weight:600}
+.tt-pack-card:hover img{border-color:#E9ECEE}
+@media (max-width:900px){.tt-pack-list{font-size:15px;gap:4px}.tt-pack-grid{gap:10px}.tt-pack-card span{font-size:12px}}
