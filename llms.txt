@@ -1,6 +1,6 @@
 # Finishwork Studio
 
-> Architectural film finishes for hotels, condos and offices. Based in Burlington, Ontario, serving the GTA and surrounding areas. We refinish doors, reception desks, headboards, lobby walls and elevator interiors with Bodaq or 3M architectural film that looks like real wood, stone and metal, usually in 1 to 3 days, area by area, at a fraction of the cost of replacement.
+> Architectural film finishes (architectural wraps) for hotels, condos and offices. Based in Burlington, Ontario, serving the GTA and surrounding areas (Toronto, Mississauga, Brampton, Vaughan, Markham, Oakville, Burlington, Milton and Hamilton). We refinish doors, reception desks, headboards, lobby walls and elevator interiors with Bodaq or 3M architectural film that looks like real wood, stone and metal, usually in 1 to 3 days, area by area, at a fraction of the cost of replacement.
 
 Key facts:
 - Film: Bodaq or 3M DI-NOC architectural film, rated by the makers to last 10 years or more indoors. Fire-tested, with flame and smoke test data for inspectors.
@@ -16,7 +16,8 @@ Starting prices (CAD, before HST; final price depends on finish, film, surface c
 - Door face, both sides: $950 to $1,200
 - Door frame and trim, add-on: $150 to $200 per frame. Fire-rated frames are left uncovered.
 - Hotel headboard: $600 to $800
-- Reception desk or vanity front: $550 to $850
+- Vanity, desk or dresser front: $550 to $850
+- Reception or concierge desk: from $1,200
 - Elevator landing doors: $800 to $1,200 per floor
 - Elevator cab interior: $7,000 to $12,000 plus the elevator contractor's fee (new interior: $25,000 to $50,000+)
 - $1,500 job minimum. Volume pricing on request for 20+ items.
@@ -37,3 +38,9 @@ Starting prices (CAD, before HST; final price depends on finish, film, surface c
 - [About](https://finishworkstudio.ca/about/)
 - [Careers](https://finishworkstudio.ca/careers/): installer and trainee roles
 - [Contact](https://finishworkstudio.ca/contact/): get a price from photos
+- [Guides](https://finishworkstudio.ca/guides/): short answers about architectural wraps
+- [What is an architectural wrap?](https://finishworkstudio.ca/guides/what-is-an-architectural-wrap/)
+- [Architectural wrap cost in the GTA](https://finishworkstudio.ca/guides/architectural-wrap-cost/)
+- [Wrap vs paint vs replace](https://finishworkstudio.ca/guides/wrap-vs-paint-vs-replace/)
+- [Architectural film, fire code and TSSA in Ontario](https://finishworkstudio.ca/guides/architectural-film-fire-code-ontario/)
+- [Elevator cab renovation: wrap or new interior](https://finishworkstudio.ca/guides/elevator-cab-renovation/)

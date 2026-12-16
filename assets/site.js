@@ -43,7 +43,7 @@ window.TSW_SCRIPT_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
    Paste your Property ID from tawk.to > Administration > Chat Widget > Direct Chat Link
    (https://tawk.to/chat/PROPERTY_ID/WIDGET_ID). Chat stays off until it is set. */
 (function(){
-  var TAWK_PROPERTY='PASTE_TAWK_PROPERTY_ID', TAWK_WIDGET='default';
+  var TAWK_PROPERTY='6b22297e8899fc43c475d580', TAWK_WIDGET='1k9un45bf';
   if(/^PASTE/.test(TAWK_PROPERTY)) return;
   window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
   var s=document.createElement('script');s.async=true;s.src='https://embed.tawk.to/'+TAWK_PROPERTY+'/'+TAWK_WIDGET;s.charset='UTF-8';s.setAttribute('crossorigin','*');document.body.appendChild(s);
