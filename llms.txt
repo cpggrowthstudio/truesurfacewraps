@@ -22,18 +22,18 @@ Starting prices (CAD, before HST; final price depends on finish, film, surface c
 - $1,500 job minimum. Volume pricing on request for 20+ items.
 
 ## Pages
-- [Home](https://cpggrowthstudio.github.io/truesurfacewraps/): what we do and how it works
-- [Services](https://cpggrowthstudio.github.io/truesurfacewraps/services/): everything we refinish
-- [Lobbies](https://cpggrowthstudio.github.io/truesurfacewraps/lobbies/): condo and office lobbies, feature walls, reception desks
-- [Hotels](https://cpggrowthstudio.github.io/truesurfacewraps/hotels/): guest room doors, headboards, vanities, corridors
-- [Elevators](https://cpggrowthstudio.github.io/truesurfacewraps/elevators/): cab interiors and landing doors
-- [Doors and millwork](https://cpggrowthstudio.github.io/truesurfacewraps/doors-millwork/): suite doors, frames, cabinetry
-- [Offices](https://cpggrowthstudio.github.io/truesurfacewraps/offices/): office furniture and reception areas
-- [Finishes](https://cpggrowthstudio.github.io/truesurfacewraps/finishes/): our 12 finishes with codes (3M codes, most with a close Bodaq match), shown in real spaces
-- [Pricing](https://cpggrowthstudio.github.io/truesurfacewraps/pricing/): starting prices and warranty
-- [Projects](https://cpggrowthstudio.github.io/truesurfacewraps/projects/): typical project examples
-- [Property managers](https://cpggrowthstudio.github.io/truesurfacewraps/property-managers/): for condo boards and property managers
-- [Trade](https://cpggrowthstudio.github.io/truesurfacewraps/trade/): for designers, contractors and GCs
-- [About](https://cpggrowthstudio.github.io/truesurfacewraps/about/)
-- [Careers](https://cpggrowthstudio.github.io/truesurfacewraps/careers/): installer and trainee roles
-- [Contact](https://cpggrowthstudio.github.io/truesurfacewraps/contact/): get a price from photos
+- [Home](https://finishworkstudio.ca/): what we do and how it works
+- [Services](https://finishworkstudio.ca/services/): everything we refinish
+- [Lobbies](https://finishworkstudio.ca/lobbies/): condo and office lobbies, feature walls, reception desks
+- [Hotels](https://finishworkstudio.ca/hotels/): guest room doors, headboards, vanities, corridors
+- [Elevators](https://finishworkstudio.ca/elevators/): cab interiors and landing doors
+- [Doors and millwork](https://finishworkstudio.ca/doors-millwork/): suite doors, frames, cabinetry
+- [Offices](https://finishworkstudio.ca/offices/): office furniture and reception areas
+- [Finishes](https://finishworkstudio.ca/finishes/): our 12 finishes with codes (3M codes, most with a close Bodaq match), shown in real spaces
+- [Pricing](https://finishworkstudio.ca/pricing/): starting prices and warranty
+- [Projects](https://finishworkstudio.ca/projects/): typical project examples
+- [Property managers](https://finishworkstudio.ca/property-managers/): for condo boards and property managers
+- [Trade](https://finishworkstudio.ca/trade/): for designers, contractors and GCs
+- [About](https://finishworkstudio.ca/about/)
+- [Careers](https://finishworkstudio.ca/careers/): installer and trainee roles
+- [Contact](https://finishworkstudio.ca/contact/): get a price from photos
