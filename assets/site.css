@@ -716,3 +716,9 @@ td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
 .tt-pack-card span{font-size:14px;font-weight:600}
 .tt-pack-card:hover img{border-color:#E9ECEE}
 @media (max-width:900px){.tt-pack-list{font-size:15px;gap:4px}.tt-pack-grid{gap:10px}.tt-pack-card span{font-size:12px}}
+
+/* Bigger quote buttons (Dec 2026) */
+.btn-lg{min-height:58px;padding:16px 32px;font-size:18px}
+.btn-lg svg{width:20px;height:20px}
+@media (max-width:900px){.site .nav-cta{display:inline-flex;min-height:38px;padding:6px 14px;font-size:14px}}
+@media (max-width:480px){.logo-svg{height:30px}.nav-in{gap:12px}.nav-right{gap:8px}.site .nav-cta{padding:6px 12px;font-size:13px}}

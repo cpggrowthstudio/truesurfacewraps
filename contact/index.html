@@ -42,7 +42,7 @@
 </ul>
 </nav>
 <div class="nav-right">
-<a class="btn btn-primary btn-sm nav-cta" href="../contact/">Get a price from photos</a>
+<a class="btn btn-primary btn-sm nav-cta" href="../contact/">Get a quote</a>
 <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
 </div>
 </div>
@@ -55,20 +55,12 @@
 <div class="row" style="justify-content: space-between;">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><span>Get a quote</span></nav>
 </div>
-<p class="eyebrow">Get a price from photos</p>
 <h1 class="h1 h1-sm">Send photos and get a price in 1 business day.</h1>
-<p class="lede">No site visit needed to start. Then, within 2 business days, a pack you can send to your board, owner or manager for approval:</p>
-<ul class="check-list" style="margin-top:-8px">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><div><p class="body">Your own space shown in two or three finishes</p></div></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><div><p class="body">Per unit prices next to the cost of replacing</p></div></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><div><p class="body">Schedule, warranty and insurance</p></div></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><div><p class="body">Flame and smoke test data for each finish</p></div></li>
-</ul>
-<div class="stack-8"><p class="small muted" style="margin:0">See a sample pack (PDF):</p><div style="display:grid;grid-template-columns:repeat(3,minmax(0,140px));gap:16px"><a href="../assets/samples/finishwork-sample-pack-condo.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px;text-decoration:none"><img src="../images/samples/sample-pack-condo.jpg" alt="Sample approval pack, Condo" loading="lazy" style="width:100%;border:1px solid #CDD5DC;border-radius:6px;display:block"><span class="small" style="font-weight:600">Condo</span></a><a href="../assets/samples/finishwork-sample-pack-hotel.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px;text-decoration:none"><img src="../images/samples/sample-pack-hotel.jpg" alt="Sample approval pack, Hotel" loading="lazy" style="width:100%;border:1px solid #CDD5DC;border-radius:6px;display:block"><span class="small" style="font-weight:600">Hotel</span></a><a href="../assets/samples/finishwork-sample-pack-office.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px;text-decoration:none"><img src="../images/samples/sample-pack-office.jpg" alt="Sample approval pack, Office lobby" loading="lazy" style="width:100%;border:1px solid #CDD5DC;border-radius:6px;display:block"><span class="small" style="font-weight:600">Office lobby</span></a></div></div>
+<p class="lede" style="margin-top:-8px">No site visit needed to start.</p>
 
-<form id="quote-form" class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 28px;" novalidate>
+<form id="quote-form" class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 24px;" novalidate>
 <fieldset class="field">
-<legend>1. What kind of building is it?</legend>
+<legend>Type of building</legend>
 <div class="opt-grid" style="margin-top: 8px;">
 <label class="opt"><input type="radio" name="propertyType" value="Hotel" required>Hotel</label>
 <label class="opt"><input type="radio" name="propertyType" value="Condo building">Condo building</label>
@@ -79,7 +71,7 @@
 </div>
 </fieldset>
 <fieldset class="field">
-<legend>2. What needs refinishing?</legend>
+<legend>What needs refinishing?</legend>
 <div class="opt-grid" style="margin-top: 8px;">
 <label class="opt"><input type="checkbox" name="surfaces" value="Doors">Doors</label>
 <label class="opt"><input type="checkbox" name="surfaces" value="Headboards">Headboards</label>
@@ -90,18 +82,16 @@
 </div>
 </fieldset>
 <div class="form">
-<div class="field"><label for="q-count">Rough quantity</label><input id="q-count" name="quantity" type="text" placeholder="e.g. 120 doors, 2 elevator cabs"></div>
-<div class="field"><label for="q-when">When do you need it done?</label><select id="q-when" name="timing"><option>Within 3 months</option><option>This month</option><option>3 to 6 months</option><option>Just budgeting</option></select></div>
-<div class="field field-full"><label for="q-photos">3. Photos</label>
+<div class="field field-full"><label for="q-count">How many, roughly?</label><input id="q-count" name="quantity" type="text" placeholder="e.g. 120 doors, 2 elevator cabs"></div>
+<div class="field field-full"><label for="q-photos">Photos</label>
 <label class="drop" for="q-photos" style="cursor:pointer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5M7 10l5-5 5 5M5 19h14"></path></svg><span class="h4">Choose photos</span><span class="hint" id="q-photo-hint">A wide shot and a close shot of each surface type. JPG, PNG or HEIC, up to 10 photos.</span></label>
 <input id="q-photos" name="photos" type="file" accept="image/*" multiple style="position:absolute;width:1px;height:1px;opacity:0">
 </div>
 <div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" type="text" autocomplete="name" required></div>
-<div class="field"><label for="q-role">Your role</label><select id="q-role" name="role"><option value="">Choose your role</option><option>Hotel owner or general manager</option><option>Condo or property manager</option><option>Board member</option><option>Office or facilities manager</option><option>Interior designer or architect</option><option>General contractor</option><option>Other</option></select></div>
 <div class="field"><label for="q-email">Work email</label><input id="q-email" name="email" type="email" autocomplete="email" required></div>
 <div class="field"><label for="q-phone">Phone (optional)</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
-<div class="field field-full"><label for="q-addr">Property address or city</label><input id="q-addr" name="location" type="text" placeholder="Burlington, ON"></div>
-<div class="field field-full"><label for="q-notes">Anything else? (optional)</label><textarea id="q-notes" name="notes" placeholder="Finish you have in mind, access times, brand standards, board meeting date"></textarea></div>
+<div class="field"><label for="q-addr">City or address</label><input id="q-addr" name="location" type="text" placeholder="Burlington, ON"></div>
+<div class="field field-full"><label for="q-notes">Anything else? (optional)</label><textarea id="q-notes" name="notes" placeholder="When you need it done, finish you like, board meeting date"></textarea></div>
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 <label class="field-full small" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="consent" value="yes" style="margin-top:4px;width:18px;height:18px;accent-color:var(--accent)">Send me occasional updates on finishes and pricing from Finishwork Studio (ahmed@finishworkstudio.ca). You can unsubscribe at any time.</label>
 </div>
@@ -117,19 +107,19 @@
 
 <aside class="stack-24">
 <div class="card"><div class="card-pad">
-<h2 class="h3">Prefer email?</h2>
-<p class="mono" style="margin: 0;"><a href="mailto:ahmed@finishworkstudio.ca">ahmed@finishworkstudio.ca</a></p>
-<p class="small muted" style="margin: 0;">Mon to Fri, 8 am to 6 pm. Installs run during the day; nights and weekends on request.</p>
+<h2 class="h3">What you get</h2>
+<ul class="stack-8 small" style="margin: 0; padding-left: 18px; color: #3F4D59;">
+<li>A price per unit within 1 business day.</li>
+<li>Within 2 business days, a pack for your board or owner: your space in two or three finishes, prices, fire test data and insurance.</li>
+</ul>
+<p class="small muted" style="margin:0">See a sample pack (PDF):</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px"><a href="../assets/samples/finishwork-sample-pack-condo.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px;text-decoration:none"><img src="../images/samples/sample-pack-condo.jpg" alt="Sample approval pack, Condo" loading="lazy" style="width:100%;border:1px solid #CDD5DC;border-radius:6px;display:block"><span class="small" style="font-weight:600">Condo</span></a><a href="../assets/samples/finishwork-sample-pack-hotel.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px;text-decoration:none"><img src="../images/samples/sample-pack-hotel.jpg" alt="Sample approval pack, Hotel" loading="lazy" style="width:100%;border:1px solid #CDD5DC;border-radius:6px;display:block"><span class="small" style="font-weight:600">Hotel</span></a><a href="../assets/samples/finishwork-sample-pack-office.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px;text-decoration:none"><img src="../images/samples/sample-pack-office.jpg" alt="Sample approval pack, Office" loading="lazy" style="width:100%;border:1px solid #CDD5DC;border-radius:6px;display:block"><span class="small" style="font-weight:600">Office</span></a></div>
 </div></div>
 <div class="card"><div class="card-pad">
-<h2 class="h3">What happens next</h2>
-<ol class="stack-8 small" style="margin: 0; padding-left: 18px; color: #3F4D59;">
-<li>We review your photos and reply with a price per unit.</li>
-<li>Within 2 business days, your approval pack. Hotels: we also book your free sample door (projects of about 20 doors or more).</li>
-<li>You approve the finish and we schedule the install.</li>
-</ol>
+<h2 class="h3">Prefer email?</h2>
+<p class="mono" style="margin: 0;"><a href="mailto:ahmed@finishworkstudio.ca">ahmed@finishworkstudio.ca</a></p>
+<p class="small muted" style="margin: 0;">Mon to Fri, 8 am to 6 pm.</p>
 </div></div>
-<div class="card"><div class="card-pad"><h2 class="h3">Service area</h2><p class="small muted" style="margin:0">Based in Burlington, serving the GTA and surrounding areas.</p></div></div>
 </aside>
 </div>
 </section>
