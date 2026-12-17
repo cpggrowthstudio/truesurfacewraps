@@ -805,3 +805,11 @@ td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
  .svc-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
  .svc-card{scroll-snap-align:start}
 }
+/* v19: About page, short */
+.ab-pts{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.ab-pts li{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:20px}
+.ab-pts svg{width:30px;height:30px;color:#4F5D69}
+.ab-pts b{display:block;font-size:18px;margin-bottom:4px}
+.ab-pts span{display:block;font-size:15px;line-height:1.45;color:var(--muted)}
+.ab-foot{margin:24px 0 0;font-size:17px;color:var(--graphite)}
+@media (max-width:900px){.ab-pts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ab-pts li{padding:14px}.ab-pts b{font-size:15px}.ab-pts span{font-size:13px}}
