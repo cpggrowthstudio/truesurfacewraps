@@ -35,6 +35,7 @@
 </a>
 <nav aria-label="Main">
 <ul class="nav-links">
+<li><a href="../" class="">Home</a></li>
 <li><a href="../services/" class="">Services</a></li>
 <li><a href="../finishes/" class="">Finishes</a></li>
 <li><a href="../projects/" class="">Projects</a></li>
@@ -50,23 +51,18 @@
 </header>
 
 <main id="main">
-<section class="section tt-page-hero band-night">
-<div class="wrap stack-24">
-<div class="row" style="justify-content: space-between;">
+<section class="section tt-page-hero band-night pr-hero">
+<div class="wrap stack-16">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><span>Pricing</span></nav>
-</div>
-<p class="eyebrow">Pricing</p>
-<h1 class="h1 h1-sm" style="max-width: 900px;">Our starting prices</h1>
-<p class="lede">Per unit, in CAD before HST, with 3M or Bodaq film. Final price depends on finish, film, surface condition, access and schedule. Includes standard prep: cleaning, minor dent and hole filling, sanding and primer where needed. Major repair is quoted from photos. $1,500 job minimum. Large or detailed pieces quoted from photos. Send photos for your exact price within 1 business day, and an approval pack for your board or owner within 2.</p>
-<div class="tt-facts tt-facts-4 tt-facts-dark"><div class="tt-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"></path><circle cx="15" cy="12" r="1"></circle></svg><p class="tt-fact-v">From $500</p><p class="tt-fact-l">per door face, one side</p></div><div class="tt-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"></path><circle cx="7.5" cy="8.5" r="1.5"></circle></svg><p class="tt-fact-v">From $550</p><p class="tt-fact-l">per desk front. Headboards from $600.</p></div><div class="tt-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 12.5l2.5 2.5L16 9.5"></path></svg><p class="tt-fact-v">$22 to $35</p><p class="tt-fact-l">per sq ft, lobby walls</p></div><div class="tt-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5A8 8 0 1111.5 4a6.5 6.5 0 008.5 8.5z"></path></svg><p class="tt-fact-v">From $7,000*</p><p class="tt-fact-l">per elevator cab, plus contractor fee</p></div></div>
+<h1 class="h1 h1-sm">Our starting prices</h1>
+<p class="lede">Per unit, with 3M or Bodaq film. Pick a category to see the full list. Send photos and we reply with your exact price in 1 business day.</p>
+<div class="pr-tiles" role="tablist" aria-label="Price categories"><button type="button" class="pr-tile is-on" role="tab" aria-selected="true" aria-controls="pr-doors" id="tab-doors"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1"></rect><circle cx="15" cy="12" r="1"></circle></svg><span class="pr-tile-n">Doors and hotel rooms</span><span class="pr-tile-v">from $500</span><span class="pr-tile-l">per door face</span></button><button type="button" class="pr-tile" role="tab" aria-selected="false" aria-controls="pr-elevators" id="tab-elevators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"></rect><path d="M12 3v18M9 9l-1.5 2M15 9l1.5 2"></path></svg><span class="pr-tile-n">Elevators</span><span class="pr-tile-v">from $800*</span><span class="pr-tile-l">per floor, landing doors</span></button><button type="button" class="pr-tile" role="tab" aria-selected="false" aria-controls="pr-lobbies" id="tab-lobbies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"></path></svg><span class="pr-tile-n">Lobbies</span><span class="pr-tile-v">$22 to $35</span><span class="pr-tile-l">per sq ft of wall</span></button><button type="button" class="pr-tile" role="tab" aria-selected="false" aria-controls="pr-office" id="tab-office"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18v3H3zM5 13v8M19 13v8M14 13v5h5"></path></svg><span class="pr-tile-n">Office furniture</span><span class="pr-tile-v">from $1,200</span><span class="pr-tile-l">per reception desk</span></button></div>
 </div>
 </section>
 
-<section class="section band-white band-line">
-<div class="wrap stack-40">
-<div class="stack-16">
-<h2 class="h2">Doors, hotels and millwork</h2>
-<div class="table-box">
+<section class="section band-white pr-tables">
+<div class="wrap">
+<div class="pr-panel" role="tabpanel" id="pr-doors" aria-labelledby="tab-doors"><h2 class="h3 pr-panel-h">Doors and hotel rooms</h2><div class="table-box">
 <table class="table">
 <thead><tr><th>Item</th><th>Starting price</th><th>Compare to full replacement</th><th>Time on site</th></tr></thead>
 <tbody>
@@ -79,11 +75,8 @@
 <tr><td data-label="Item" class="em">Lobby or concierge desk</td><td data-label="Starting price" class="num save">from $1,200</td><td data-label="Compare to full replacement">New millwork</td><td data-label="Time on site">Half a day</td></tr>
 </tbody>
 </table>
-</div>
-</div>
-<div class="stack-16">
-<h2 class="h2">Elevators</h2>
-<div class="table-box">
+</div></div>
+<div class="pr-panel" role="tabpanel" id="pr-elevators" aria-labelledby="tab-elevators"><h2 class="h3 pr-panel-h">Elevators</h2><div class="table-box">
 <table class="table">
 <thead><tr><th>Item</th><th>Starting price</th><th>Compare to full replacement</th><th>Time on site</th></tr></thead>
 <tbody>
@@ -91,12 +84,8 @@
 <tr><td data-label="Item" class="em">Landing doors, per floor</td><td data-label="Starting price" class="num save">from $800*</td><td data-label="Compare to full replacement">New door skins</td><td data-label="Time on site">2 to 3 hours</td></tr>
 </tbody>
 </table>
-</div>
-<p class="small muted" style="margin: 0;">*In Ontario, cab and landing changes must be done by or under a TSSA registered elevator contractor. Their fee is billed separately; we can quote alongside them so you see one total.</p>
-</div>
-<div class="stack-16">
-<h2 class="h2">Lobbies</h2>
-<div class="table-box">
+</div><p class="small muted" style="margin: 0;">*In Ontario, cab and landing changes must be done by or under a TSSA registered elevator contractor. Their fee is billed separately; we can quote alongside them so you see one total.</p></div>
+<div class="pr-panel" role="tabpanel" id="pr-lobbies" aria-labelledby="tab-lobbies"><h2 class="h3 pr-panel-h">Lobbies</h2><div class="table-box">
 <table class="table">
 <thead><tr><th>Item</th><th>Starting price</th><th>Compare to full replacement</th><th>Time on site</th></tr></thead>
 <tbody>
@@ -105,11 +94,8 @@
 <tr><td data-label="Item" class="em">Elevator lobby, per floor</td><td data-label="Starting price" class="num save">$1,600 to $2,400*</td><td data-label="Compare to full replacement">New wall finishes and door skins</td><td data-label="Time on site">1 day</td></tr>
 </tbody>
 </table>
-</div>
-</div>
-<div class="stack-16">
-<h2 class="h2">Office furniture</h2>
-<div class="table-box">
+</div></div>
+<div class="pr-panel" role="tabpanel" id="pr-office" aria-labelledby="tab-office"><h2 class="h3 pr-panel-h">Office furniture</h2><div class="table-box">
 <table class="table">
 <thead><tr><th>Item</th><th>Starting price</th><th>Compare to full replacement</th><th>Time on site</th></tr></thead>
 <tbody>
@@ -118,22 +104,21 @@
 <tr><td data-label="Item" class="em">Storage or overhead bin front</td><td data-label="Starting price" class="num save">Quoted from photos</td><td data-label="Compare to full replacement">New components</td><td data-label="Time on site">1 hour</td></tr>
 </tbody>
 </table>
-</div>
-</div>
+</div></div>
+<ul class="pr-incl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg><div><b>Standard prep included</b><span>Cleaning, filling small dents, sanding</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-2.5z"></path></svg><div><b>Bigger repairs extra</b><span>Quoted from your photos</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18"></path></svg><div><b>$1,500 job minimum</b><span>Prices in CAD before HST</span></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"></path></svg><div><b>20+ items?</b><span>Ask for volume pricing</span></div></li></ul>
 </div>
 </section>
 
 <section class="section">
 <div class="wrap split split-top">
 <div class="stack-16">
-<p class="eyebrow">What changes the price</p>
-<h2 class="h2">These four things change the price.</h2>
+<h2 class="h2">What changes the price</h2>
 </div>
 <div class="grid-2">
 <div class="card"><div class="card-pad"><h3 class="h4">Finish</h3><p class="body small muted">Solids and common woods cost less than specialty metals and stones.</p></div></div>
-<div class="card"><div class="card-pad"><h3 class="h4">Surface condition</h3><p class="body small muted">Standard prep is included: cleaning, minor dents and holes filled, sanding, primer where needed. Deep gouges, peeling or swollen surfaces and broken edges are quoted extra.</p></div></div>
+<div class="card"><div class="card-pad"><h3 class="h4">Surface condition</h3><p class="body small muted">Small dents and holes are filled as part of the price. Deep damage or swollen surfaces cost extra.</p></div></div>
 <div class="card"><div class="card-pad"><h3 class="h4">Detail</h3><p class="body small muted">Raised panels, grooves and tight corners take longer than flat slabs.</p></div></div>
-<div class="card"><div class="card-pad"><h3 class="h4">Volume and access</h3><p class="body small muted">A full floor costs less per door than a single door. 20+ items? Ask for volume pricing. Daytime installs; nights and weekends on request.</p></div></div>
+<div class="card"><div class="card-pad"><h3 class="h4">Volume and access</h3><p class="body small muted">A full floor costs less per door than a single door. Nights and weekends on request.</p></div></div>
 </div>
 </div>
 </section>
@@ -218,5 +203,6 @@
 
 </div>
 <script src="../assets/site.js?v=12" defer></script>
+<script>(function(){var t=[].slice.call(document.querySelectorAll(".pr-tile"));if(!t.length)return;document.documentElement.classList.add("pr-js");function on(b){t.forEach(function(x){var y=x===b;x.classList.toggle("is-on",y);x.setAttribute("aria-selected",y);document.getElementById(x.getAttribute("aria-controls")).hidden=!y;});}t.forEach(function(b){b.addEventListener("click",function(){on(b)})});on(t[0]);})();</script>
 </body>
 </html>
