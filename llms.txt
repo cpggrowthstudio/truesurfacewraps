@@ -31,7 +31,7 @@ Starting prices (CAD, before HST; final price depends on finish, film, surface c
 - [Doors and millwork](https://finishworkstudio.ca/doors-millwork/): suite doors, frames, cabinetry
 - [Offices](https://finishworkstudio.ca/offices/): office furniture and reception areas
 - [Pricing](https://finishworkstudio.ca/pricing/): starting prices and warranty
-- [Projects](https://finishworkstudio.ca/projects/): typical project examples
+- [Projects](https://finishworkstudio.ca/projects/): example jobs (not past clients) with time on site and cost against replacing
 - [Property managers](https://finishworkstudio.ca/property-managers/): for condo boards and property managers
 - [Trade](https://finishworkstudio.ca/trade/): for designers, contractors and GCs
 - [About](https://finishworkstudio.ca/about/)
