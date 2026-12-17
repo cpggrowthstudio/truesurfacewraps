@@ -722,3 +722,24 @@ td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
 .btn-lg svg{width:20px;height:20px}
 @media (max-width:900px){.site .nav-cta{display:inline-flex;min-height:38px;padding:6px 14px;font-size:14px}}
 @media (max-width:480px){.logo-svg{height:30px}.nav-in{gap:12px}.nav-right{gap:8px}.site .nav-cta{padding:6px 12px;font-size:13px}}
+
+/* v19: full-bleed hero photo, problem-led headline, point form */
+.hero-full{position:relative;isolation:isolate;padding:0;min-height:calc(100svh - 77px);display:flex}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;z-index:-2}
+.hero-full::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(22,28,33,.94) 0%,rgba(22,28,33,.82) 38%,rgba(22,28,33,.25) 70%,rgba(22,28,33,.1) 100%),linear-gradient(0deg,rgba(22,28,33,.92) 0%,rgba(22,28,33,0) 30%)}
+.hero-full-in{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(20px,4vh,48px);width:100%;padding-top:clamp(28px,7vh,96px)}
+.hero-copy{display:flex;flex-direction:column;gap:clamp(14px,2.4vh,26px);max-width:640px}
+.hero-full .tt-mega{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero-pts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:clamp(8px,1.4vh,14px)}
+.hero-pts li{display:flex;align-items:center;gap:12px;font-size:clamp(16px,2.3vh,19px);line-height:1.35;color:#fff;font-weight:500}
+.hero-pts svg{flex:none;width:24px;height:24px;color:var(--pop)}
+.hero-full .tt-trust{margin:0;border-top-color:rgba(255,255,255,.22)}
+@media (max-width:1080px){.hero-full::before{background:linear-gradient(90deg,rgba(22,28,33,.92) 0%,rgba(22,28,33,.7) 60%,rgba(22,28,33,.35) 100%),linear-gradient(0deg,rgba(22,28,33,.92) 0%,rgba(22,28,33,0) 35%)}}
+@media (max-width:700px){
+ .hero-full .hero-bg{object-position:70% 50%}
+ .hero-full::before{background:linear-gradient(180deg,rgba(22,28,33,.6) 0%,rgba(22,28,33,.72) 50%,rgba(22,28,33,.95) 100%)}
+ .hero-full-in{padding-top:28px;gap:20px}
+ .hero-pts li{font-size:15px;gap:10px}
+ .hero-pts svg{width:20px;height:20px}
+ .hero-full .btn-lg{min-height:52px;padding:14px 24px;font-size:17px}
+}
