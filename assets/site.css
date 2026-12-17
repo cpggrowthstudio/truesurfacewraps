@@ -777,3 +777,31 @@ td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
 .pr-incl svg{width:22px;height:22px;flex:none;color:#4F5D69;margin-top:1px}
 .pr-incl b{display:block;font-size:14px}.pr-incl span{display:block;font-size:13px;color:var(--muted)}
 @media (max-width:900px){.pr-tiles,.pr-incl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pr-tile{padding:10px 12px;column-gap:8px}.pr-tile svg{width:24px;height:24px}.pr-tile-n,.pr-tile-l{font-size:11.5px}.pr-tile-v{font-size:19px}}
+/* v19: Services page, merged with Finishes */
+.svc-hero{padding-block:clamp(20px,3.5vh,36px) clamp(24px,4vh,40px) !important}
+.svc-hero .lede{max-width:62ch;margin:0}
+.svc-jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.site a.svc-jump{display:inline-flex;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff;font-size:14px;font-weight:600;text-decoration:none}
+.site a.svc-jump:hover{background:#E9ECEE;color:var(--night)}
+.svc-sec{padding-block:clamp(28px,5vh,56px);scroll-margin-top:77px}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:20px}
+.svc-head .h2{margin:0;font-size:clamp(30px,4.6vh,44px)}
+.svc-head p.muted{margin:6px 0 0;max-width:56ch}
+.svc-meta{text-align:right;flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.svc-price{margin:0;font-size:16px}.svc-price b{font-size:22px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc-card{margin:0}
+.svc-ph{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--accent-tint)}
+.svc-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.svc-ct{margin:10px 0 6px;font-weight:700;font-size:15px}
+.svc-fins{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.svc-fins li{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:3px 9px 3px 4px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.svc-fins .chipbox{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.svc-fins .code{display:none}
+#finishes{scroll-margin-top:77px}
+@media (max-width:900px){
+ .svc-head{flex-direction:column;align-items:flex-start;gap:8px}
+ .svc-meta{align-items:flex-start;text-align:left}
+ .svc-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+ .svc-card{scroll-snap-align:start}
+}
