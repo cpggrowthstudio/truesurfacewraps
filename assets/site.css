@@ -813,3 +813,6 @@ td[data-label="Compare to full replacement"]{color:var(--muted);font-weight:400}
 .ab-pts span{display:block;font-size:15px;line-height:1.45;color:var(--muted)}
 .ab-foot{margin:24px 0 0;font-size:17px;color:var(--graphite)}
 @media (max-width:900px){.ab-pts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ab-pts li{padding:14px}.ab-pts b{font-size:15px}.ab-pts span{font-size:13px}}
+.hero-what{margin:0;font-size:clamp(18px,2.7vh,23px);line-height:1.4;color:#fff;font-weight:600;max-width:34ch}
+@media (max-width:700px){.hero-what{font-size:17px}}
+@media (max-width:700px) and (max-height:700px){.hero-copy{gap:10px}.hero-full-in{padding-top:18px;gap:14px}.hero-what{font-size:16px}.hero-pts li{font-size:14px}}
