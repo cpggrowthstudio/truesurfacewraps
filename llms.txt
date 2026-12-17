@@ -24,13 +24,12 @@ Starting prices (CAD, before HST; final price depends on finish, film, surface c
 
 ## Pages
 - [Home](https://finishworkstudio.ca/): what we do and how it works
-- [Services](https://finishworkstudio.ca/services/): everything we refinish
+- [Services](https://finishworkstudio.ca/services/): everything we refinish, with photos of each service and the 12 finishes used (3M codes, most with a close Bodaq match)
 - [Lobbies](https://finishworkstudio.ca/lobbies/): condo and office lobbies, feature walls, reception desks
 - [Hotels](https://finishworkstudio.ca/hotels/): guest room doors, headboards, vanities, corridors
 - [Elevators](https://finishworkstudio.ca/elevators/): cab interiors and landing doors
 - [Doors and millwork](https://finishworkstudio.ca/doors-millwork/): suite doors, frames, cabinetry
 - [Offices](https://finishworkstudio.ca/offices/): office furniture and reception areas
-- [Finishes](https://finishworkstudio.ca/finishes/): our 12 finishes with codes (3M codes, most with a close Bodaq match), shown in real spaces
 - [Pricing](https://finishworkstudio.ca/pricing/): starting prices and warranty
 - [Projects](https://finishworkstudio.ca/projects/): typical project examples
 - [Property managers](https://finishworkstudio.ca/property-managers/): for condo boards and property managers
